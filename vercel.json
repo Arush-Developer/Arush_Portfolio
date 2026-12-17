@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/((?!googlefb8cfeeea5c530bb\\.html$).*)",
+      "destination": "https://arushgportfolio.vercel.app/",
+      "permanent": true
+    }
+  ]
+}
